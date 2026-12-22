@@ -1,0 +1,19 @@
+name: VEIN
+options:
+  bundleIdPrefix: com.vein
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  VEIN:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vein.player
+        INFOPLIST_KEY_CFBundleDisplayName: VEIN
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UIBackgroundModes: audio
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
